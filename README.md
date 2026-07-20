@@ -1,4 +1,4 @@
 # git-demo
 this is my first git repo
 <br>
-author -Pavitra G 
+author - Pavitra Gundikeri
